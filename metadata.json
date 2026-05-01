@@ -1,0 +1,6 @@
+{
+  "name": "PredictX: Exam Question Predictor",
+  "description": "AI-powered tool for autonomous institutes to analyze question banks, map CO-PO and BT levels, and predict probable exam questions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

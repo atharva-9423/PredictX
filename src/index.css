@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,900;1,900&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Playfair Display", serif;
+
+  --color-theme-bg: var(--theme-bg);
+  --color-theme-fg: var(--theme-fg);
+  --color-theme-border: var(--theme-border);
+  --color-theme-accent: var(--theme-accent);
+  --color-theme-surface: var(--theme-surface);
+}
+
+:root {
+  /* Classic (Default) */
+  --theme-bg: #E4E3E0;
+  --theme-fg: #141414;
+  --theme-border: #141414;
+  --theme-accent: #f97316;
+  --theme-surface: #ffffff;
+}
+
+[data-theme='midnight'] {
+  --theme-bg: #09090b;
+  --theme-fg: #fafafa;
+  --theme-border: #27272a;
+  --theme-accent: #f97316;
+  --theme-surface: #18181b;
+}
+
+[data-theme='blueprint'] {
+  --theme-bg: #f8fafc;
+  --theme-fg: #0f172a;
+  --theme-border: #cbd5e1;
+  --theme-accent: #2563eb;
+  --theme-surface: #ffffff;
+}
+
+[data-theme='sepia'] {
+  --theme-bg: #faf7f2;
+  --theme-fg: #433422;
+  --theme-border: #d1bfa7;
+  --theme-accent: #92400e;
+  --theme-surface: #fffefc;
+}
+
+[data-theme='obsidian'] {
+  --theme-bg: #020617;
+  --theme-fg: #f8fafc;
+  --theme-border: #1e293b;
+  --theme-accent: #38bdf8;
+  --theme-surface: #0f172a;
+}
